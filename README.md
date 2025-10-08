@@ -20,6 +20,8 @@ https://yum.oracle.com/oracle-linux-isos.html (Rocky, RHEL, etc)
 
 https://ubuntu.com/download/server
 
+https://pkg.cloudflare.com/index.html (Cloudflared package installation)
+
 ## AI Tools & Frameworks
 
 * [**vLLM Project GitHub Repository**](https://github.com/vllm-project/vllm): A high-throughput and memory-efficient inference and serving engine for Large Language Models.
