@@ -1,0 +1,127 @@
+<svg viewBox="0 0 1200 900" xmlns="http://www.w3.org/2000/svg">
+  <!-- Define gradients and styles -->
+  <defs>
+    <linearGradient id="cloudflareGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#F6821F;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E36D1A;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="dockerGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2496ED;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1D7DC9;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="runtimeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF9900;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E68A00;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="osGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0DB7ED;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0A92C1;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="gpuGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#76B900;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#5D9200;stop-opacity:1" />
+    </linearGradient>
+    
+    <filter id="shadow">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Title -->
+  <text x="600" y="35" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#333">
+    Scarborough Schools AI Architecture Reference
+  </text>
+
+  <!-- Layer 1: Users -->
+  <rect x="450" y="60" width="300" height="60" rx="10" fill="#4A90E2" stroke="#2E5C8A" stroke-width="2" filter="url(#shadow)"/>
+  <text x="600" y="95" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="white">👥 End Users / Clients</text>
+
+  <!-- Arrow -->
+  <path d="M 600 120 L 600 150" stroke="#666" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#666" />
+    </marker>
+  </defs>
+
+  <!-- Layer 2: Cloudflare -->
+  <rect x="50" y="160" width="1100" height="100" rx="10" fill="url(#cloudflareGrad)" stroke="#C55A11" stroke-width="2" filter="url(#shadow)"/>
+  <text x="80" y="190" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="white">☁️ Cloudflare Zero Trust Layer</text>
+  
+  <rect x="80" y="205" width="320" height="40" rx="5" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="1"/>
+  <text x="240" y="230" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="white">Cloudflare Tunnel (Reverse Proxy)</text>
+  
+  <rect x="440" y="205" width="280" height="40" rx="5" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="1"/>
+  <text x="580" y="230" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="white">Google Workspace/SSO</text>
+  
+  <rect x="760" y="205" width="340" height="40" rx="5" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="1"/>
+  <text x="930" y="230" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="white">Service Token + Trusted Email Header Injection</text>
+
+  <!-- Arrow -->
+  <path d="M 600 260 L 600 290" stroke="#666" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+
+  <!-- Layer 3: Docker -->
+  <rect x="50" y="300" width="1100" height="100" rx="10" fill="url(#dockerGrad)" stroke="#1D7DC9" stroke-width="2" filter="url(#shadow)"/>
+  <text x="80" y="330" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="white">🐳 Docker Container (Host Network)</text>
+  
+  <rect x="80" y="345" width="200" height="40" rx="5" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="1"/>
+  <text x="180" y="370" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="white">Open WebUI</text>
+  
+  <rect x="320" y="345" width="780" height="40" rx="5" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="1"/>
+  <text x="710" y="363" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="white">Config: OLLAMA_BASE_URL, Trusted Email Header,</text>
+  <text x="710" y="378" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="white">Cloudflare Auth Integration</text>
+
+  <!-- Arrow -->
+  <path d="M 600 400 L 600 430" stroke="#666" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+  <text x="620" y="420" font-family="Arial, sans-serif" font-size="12" fill="#666">OpenAI API</text>
+
+  <!-- Layer 4: Runtime -->
+  <rect x="50" y="440" width="1100" height="120" rx="10" fill="url(#runtimeGrad)" stroke="#CC7A00" stroke-width="2" filter="url(#shadow)"/>
+  <text x="80" y="470" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="white">🔧 LLM Runtime Layer (OpenAI API Compatible)</text>
+  
+  <rect x="80" y="485" width="310" height="60" rx="5" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="1"/>
+  <text x="235" y="507" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">TensorRT-LLM</text>
+  <text x="235" y="525" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="white">• Massively parallel</text>
+  <text x="235" y="538" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="white">• Slower model adoption</text>
+  
+  <rect x="420" y="485" width="310" height="60" rx="5" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="1"/>
+  <text x="575" y="507" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">Ollama (Port 11434)</text>
+  <text x="575" y="525" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="white">• Rapid model adoption</text>
+  <text x="575" y="538" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="white">• Good single performance</text>
+  
+  <rect x="760" y="485" width="310" height="60" rx="5" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="1"/>
+  <text x="915" y="507" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="white">vLLM</text>
+  <text x="915" y="525" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="white">• Balanced approach</text>
+  <text x="915" y="538" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="white">• Good adoption + perf</text>
+
+  <!-- Arrow -->
+  <path d="M 600 560 L 600 590" stroke="#666" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+  <text x="620" y="580" font-family="Arial, sans-serif" font-size="12" fill="#666">CUDA</text>
+
+  <!-- Layer 5: OS -->
+  <rect x="50" y="600" width="1100" height="80" rx="10" fill="url(#osGrad)" stroke="#0A92C1" stroke-width="2" filter="url(#shadow)"/>
+  <text x="80" y="630" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="white">🖥️ Operating System Layer</text>
+  
+  <rect x="80" y="645" width="480" height="25" rx="5" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="1"/>
+  <text x="320" y="663" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="white">Linux (RHEL / Oracle / Ubuntu)</text>
+  
+  <rect x="590" y="645" width="480" height="25" rx="5" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="1"/>
+  <text x="830" y="663" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="white">NVIDIA Driver + CUDA Runtime</text>
+
+  <!-- Arrow -->
+  <path d="M 600 680 L 600 710" stroke="#666" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+
+  <!-- Layer 6: Hardware -->
+  <rect x="50" y="720" width="1100" height="140" rx="10" fill="url(#gpuGrad)" stroke="#5D9200" stroke-width="2" filter="url(#shadow)"/>
+  <text x="80" y="750" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="white">🎮 Hardware Layer</text>
+  
+  <rect x="80" y="765" width="620" height="80" rx="5" fill="rgba(255,255,255,0.25)" stroke="white" stroke-width="2"/>
+  <text x="390" y="790" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="white">NVIDIA L4 GPU</text>
+  <text x="390" y="812" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="white">• 24GB VRAM</text>
+  <text x="390" y="830" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="white">• 72W TDP • ECC: OFF (nvidia-smi -e 0)</text>
+  
+  <rect x="730" y="765" width="420" height="80" rx="5" fill="rgba(255,255,255,0.25)" stroke="white" stroke-width="2"/>
+  <text x="940" y="790" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="white">Expansion Capacity</text>
+  <text x="940" y="812" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="white">• 8 PCIe Slots Available</text>
+  <text x="940" y="830" font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="white">• Up to 8 GPU Expansion</text>
+</svg>
