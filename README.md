@@ -1,10 +1,10 @@
 ## Cloudflare One/SSO Login
 
-* [**Connect Networks**](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/): Official documentation on how to connect your private networks to Cloudflare's global network, enabling secure and efficient access.
+* [**Cloudflare Tunnel**](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/): Official documentation on how to auth your private networks to Cloudflare's global network, enabling secure and efficient access via reverse proxy. 
 
 * [**Configure Self-Hosted Applications**](https://developers.cloudflare.com/cloudflare-one/applications/configure-apps/self-hosted-public-app/): A guide for setting up and securing self-hosted applications using Cloudflare Access.
 
-* [**Service Tokens**](https://developers.cloudflare.com/cloudflare-one/identity/service-tokens/): Documentation on creating and managing service tokens for authenticating machine-to-machine requests to your applications.
+* [**Service Tokens**](https://developers.cloudflare.com/cloudflare-one/identity/service-tokens/): Documentation on creating and managing service tokens for authenticating machine-to-machine requests to your applications. Also enable secure development workflows. 
 
 ## NVIDIA & AI/ML
 
