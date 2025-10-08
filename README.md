@@ -1,4 +1,4 @@
-## Cloudflare One/SSO Login
+## Cloudflare Zero Trust/SSO Login
 
 * [**Cloudflare Tunnel**](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/): Official documentation on how to auth your private networks to Cloudflare's global network, enabling secure and efficient access via reverse proxy. 
 
@@ -19,6 +19,8 @@
 https://yum.oracle.com/oracle-linux-isos.html (Rocky, RHEL, etc)
 
 https://ubuntu.com/download/server
+
+https://pkg.cloudflare.com/index.html (Cloudflared package installation)
 
 ## AI Tools & Frameworks
 
