@@ -46,3 +46,8 @@ docker run --rm --volume /var/run/docker.sock:/var/run/docker.sock containrrr/wa
 ## Boiler Plate Basic NodeJS Application (npm install after git clone)
 
 https://github.com/tsnyder-sps/storybuilder
+
+
+## Ten Thousand Foot View
+
+<img src="https://raw.githubusercontent.com/tsnyder-sps/Actem-Fall-2025/refs/heads/main/archicture_overview.svg">
